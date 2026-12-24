@@ -1,96 +1,96 @@
 {
-  "updated": "2026-12-07T06:03:52.919Z",
+  "updated": "2026-12-24T06:03:12.940Z",
   "articles": [
     {
-      "title": "REPROGRAMMING AS CONSERVATION TECH: IPSC PROMISE MEETS HARD REALITY",
+      "title": "HARVARD FINDS 6-CHEMICAL COCKTAIL THAT REVERSES CELLULAR AGING IN HUMAN SKIN",
+      "url": "https://trendkia.com/en/health/harvard-researchers-point-to-a-six-chemical-route-for-turning-back-cellular-ageing-65035",
+      "source": "Trendkia.com",
+      "publishedAt": "2026-12-07T01:40:53Z",
+      "category": "science"
+    },
+    {
+      "title": "REPROGRAMMING GOES WILD: SCIENTISTS WANT YAMANAKA FACTORS TO SAVE ENDANGERED SPECIES",
       "url": "https://www.nature.com/articles/s41580-026-01053-0",
       "source": "Nature.com",
       "publishedAt": "2026-11-26T00:00:00Z",
       "category": "science"
     },
     {
-      "title": "STEM CELL VESICLES TRIGGER IMMUNE TOLERANCE — DIABETES CURE IN SIGHT?",
-      "url": "https://www.nature.com/articles/s41565-026-02320-z",
-      "source": "Nature.com",
-      "publishedAt": "2026-11-18T00:00:00Z",
+      "title": "BREAKTHROUGH DRUG CLEARS ZOMBIE CELLS, DRAMATICALLY REVERSES SKIN AGING AND HEALS WOUNDS",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+      "source": "Science Daily",
+      "publishedAt": "2026-12-09T09:46:59Z",
       "category": "science"
     },
     {
-      "title": "ZOMBIE CELLS OBLITERATED: EXERCISE + SENOLYTICS RESTORE AGING HEARTS",
+      "title": "EXERCISE + SENOLYTICS COMBO OBLITERATES SENESCENT CELLS, RESTORES AGING HEARTS",
       "url": "https://articles.mercola.com/sites/articles/archive/2026/11/28/fisetin-senescent-cells-aging.aspx",
       "source": "Mercola.com",
       "publishedAt": "2026-11-28T00:00:00Z",
-      "category": "science"
-    },
-    {
-      "title": "SHOCKING LINK: 5 TOP ANTI-AGING TREATMENTS SHARE ONE HIDDEN MECHANISM",
-      "url": "https://www.sciencealert.com/5-different-anti-aging-treatments-have-one-surprising-thing-in-common",
-      "source": "ScienceAlert",
-      "publishedAt": "2026-11-10T21:00:00Z",
       "category": "longevity"
     },
     {
-      "title": "YALE FINDS CALORIE RESTRICTION SHORTCUT — NO STARVATION REQUIRED",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "source": "Science Daily",
-      "publishedAt": "2026-11-28T13:44:12Z",
+      "title": "SIRT6 PHOSPHORYLATION DISCOVERY UNLOCKS NEW PATHWAY TO EXTEND MOUSE LIFESPAN",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
+      "source": "Plos.org",
+      "publishedAt": "2026-12-15T14:00:00Z",
       "category": "science"
     },
     {
-      "title": "MICRO-OZEMPIC AS ANTI-AGING DRUG? SCIENTISTS WEIGH THE EVIDENCE",
-      "url": "https://www.scientificamerican.com/article/can-a-microdose-of-ozempic-help-you-live-longer/",
+      "title": "SHOCKING SCIENCE: OVARIES MAY HOLD THE MASTER KEY TO HUMAN LONGEVITY",
+      "url": "https://www.scientificamerican.com/article/why-ovaries-could-be-the-key-to-longevity/",
       "source": "Scientific American",
-      "publishedAt": "2026-11-12T17:00:00Z",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "category": "longevity"
+    },
+    {
+      "title": "SCIENTISTS REVERSE MOST COMMON FORM OF HEART FAILURE IN MICE — CURE COMING?",
+      "url": "https://www.sciencealert.com/scientists-have-successfully-reversed-the-most-common-form-of-heart-failure-in-mice",
+      "source": "ScienceAlert",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "category": "science"
+    },
+    {
+      "title": "HAIR-LOSS GEL WAKES UP DORMANT STEM CELLS — ANTI-AGING BREAKTHROUGH IN DISGUISE?",
+      "url": "https://www.medicalnewstoday.com/articles/age-appropriate-could-hair-loss-gel-help-slow-aging-waking-up-stem-cells",
+      "source": "Medical News Today",
+      "publishedAt": "2026-12-18T09:55:00Z",
       "category": "clinical"
     },
     {
-      "title": "VITAMIN B3 REVERSES BODY-WIDE NAD COLLAPSE IN MICE — NIACINAMIDE WINS",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/16/niacinamide-nad-levels.aspx",
-      "source": "Mercola.com",
-      "publishedAt": "2026-11-16T00:00:00Z",
-      "category": "science"
+      "title": "BHUTAN'S SECRET LONGEVITY BIOTECH HAVEN COLLAPSES IN SPECTACULAR FASHION",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "source": "Wired",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "category": "longevity"
     },
     {
-      "title": "440 BILLIONAIRES WORTH $5.6 TRILLION BET ON LIVING FOREVER",
+      "title": "440 BILLIONAIRES WORTH $5.6 TRILLION ARE BETTING ON LIVING FOREVER",
       "url": "https://fortune.com/2026/12/04/moonshot-billionaires-live-forever-longevity-ai-ubs/",
       "source": "Fortune",
       "publishedAt": "2026-12-04T18:01:02Z",
       "category": "longevity"
     },
     {
-      "title": "FITNESS WON'T SAVE YOUR CELLS: STRESS AGES YOU FASTER THAN WORKOUTS HELP",
-      "url": "https://www.news-medical.net/news/20261112/Your-fitness-may-say-less-about-cellular-aging-than-you-think.aspx",
-      "source": "News-Medical.Net",
-      "publishedAt": "2026-11-13T02:45:13Z",
-      "category": "science"
+      "title": "FDA HAMMERS STEM CELL CENTER OF GEORGIA WITH BLISTERING WARNING LETTER",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
+      "source": "FDA.gov",
+      "publishedAt": "2026-12-08T14:20:06Z",
+      "category": "clinical"
     },
     {
-      "title": "BRAINS GETTING SHARPER ACROSS GENERATIONS — DEMENTIA RATES FALLING",
-      "url": "https://www.nature.com/articles/s41591-026-04759-y",
-      "source": "Nature.com",
-      "publishedAt": "2026-11-17T00:00:00Z",
+      "title": "ABC INVESTIGATION: UNREGULATED WELLNESS PEPTIDES FOUND CONTAMINATED AND DANGEROUS",
+      "url": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-09T10:31:58Z",
+      "category": "clinical"
+    },
+    {
+      "title": "POLL: MOST PEOPLE DON'T ACTUALLY WANT TO LIVE MUCH LONGER — LONGEVITY FIELD STUNNED",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-18T10:00:00Z",
       "category": "longevity"
-    },
-    {
-      "title": "CARDIAC STEM CELL THERAPY TAKES SECOND RETRACTION HIT — FIELD ROCKED",
-      "url": "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/",
-      "source": "Retractionwatch.com",
-      "publishedAt": "2026-12-03T21:14:27Z",
-      "category": "clinical"
-    },
-    {
-      "title": "HIMS & HERS LAUNCHES NAD+ AND PEPTIDE TREATMENTS — ADMITS GAPS IN PROOF",
-      "url": "https://www.cnbc.com/2026/11/18/hims-hers-peptides-plus-treatments.html",
-      "source": "CNBC",
-      "publishedAt": "2026-11-18T14:02:52Z",
-      "category": "clinical"
-    },
-    {
-      "title": "STEM CELL CLINICS UNDER FIRE: FDA TARGETS MISLEADING REGENERATIVE CLAIMS",
-      "url": "https://www.thelyonfirm.com/blog/optimize-medical-group-stem-cell-investigation",
-      "source": "Thelyonfirm.com",
-      "publishedAt": "2026-12-01T17:14:43Z",
-      "category": "clinical"
     }
   ]
 }

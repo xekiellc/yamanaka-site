@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "slug": "2026-12-07",
+      "label": "Monday, December 7, 2026",
+      "updated": "2026-12-07T06:03:52.919Z",
+      "count": 13,
+      "file": "archive/edition-2026-12-07.json"
+    },
+    {
       "slug": "2026-11-19",
       "label": "Thursday, November 19, 2026",
       "updated": "2026-11-19T15:20:02.643Z",
@@ -104,13 +111,6 @@
       "updated": "2026-10-01T12:33:13.746Z",
       "count": 13,
       "file": "archive/edition-2026-10-01.json"
-    },
-    {
-      "slug": "2026-09-28",
-      "label": "Monday, September 28, 2026",
-      "updated": "2026-09-28T13:03:36.862Z",
-      "count": 13,
-      "file": "archive/edition-2026-09-28.json"
     }
   ]
 }
