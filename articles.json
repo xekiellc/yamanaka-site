@@ -1,33 +1,19 @@
 {
-  "updated": "2026-12-24T06:03:12.940Z",
+  "updated": "2026-12-31T06:03:14.020Z",
   "articles": [
     {
-      "title": "HARVARD FINDS 6-CHEMICAL COCKTAIL THAT REVERSES CELLULAR AGING IN HUMAN SKIN",
+      "title": "HARVARD FINDS SIX-CHEMICAL COCKTAIL THAT REVERSES CELLULAR AGING IN HUMAN SKIN",
       "url": "https://trendkia.com/en/health/harvard-researchers-point-to-a-six-chemical-route-for-turning-back-cellular-ageing-65035",
       "source": "Trendkia.com",
       "publishedAt": "2026-12-07T01:40:53Z",
       "category": "science"
     },
     {
-      "title": "REPROGRAMMING GOES WILD: SCIENTISTS WANT YAMANAKA FACTORS TO SAVE ENDANGERED SPECIES",
-      "url": "https://www.nature.com/articles/s41580-026-01053-0",
-      "source": "Nature.com",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "category": "science"
-    },
-    {
-      "title": "BREAKTHROUGH DRUG CLEARS ZOMBIE CELLS, DRAMATICALLY REVERSES SKIN AGING AND HEALS WOUNDS",
+      "title": "BREAKTHROUGH DRUG CLEARS ZOMBIE CELLS, DRAMATICALLY SPEEDS SKIN HEALING IN AGING TISSUE",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
       "source": "Science Daily",
       "publishedAt": "2026-12-09T09:46:59Z",
       "category": "science"
-    },
-    {
-      "title": "EXERCISE + SENOLYTICS COMBO OBLITERATES SENESCENT CELLS, RESTORES AGING HEARTS",
-      "url": "https://articles.mercola.com/sites/articles/archive/2026/11/28/fisetin-senescent-cells-aging.aspx",
-      "source": "Mercola.com",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "category": "longevity"
     },
     {
       "title": "SIRT6 PHOSPHORYLATION DISCOVERY UNLOCKS NEW PATHWAY TO EXTEND MOUSE LIFESPAN",
@@ -37,60 +23,74 @@
       "category": "science"
     },
     {
-      "title": "SHOCKING SCIENCE: OVARIES MAY HOLD THE MASTER KEY TO HUMAN LONGEVITY",
-      "url": "https://www.scientificamerican.com/article/why-ovaries-could-be-the-key-to-longevity/",
-      "source": "Scientific American",
-      "publishedAt": "2026-12-08T12:00:00Z",
+      "title": "SCIENTISTS FIND SHOCKING NEW WAY TO TARGET SENESCENT 'ZOMBIE' CELLS DRIVING AGING",
+      "url": "https://www.mindbodygreen.com/articles/new-longevity-target-zombie-cells-in-surprising-new-way-to-slow-aging",
+      "source": "mindbodygreen.com",
+      "publishedAt": "2026-12-27T11:21:00Z",
       "category": "longevity"
     },
     {
-      "title": "SCIENTISTS REVERSE MOST COMMON FORM OF HEART FAILURE IN MICE — CURE COMING?",
-      "url": "https://www.sciencealert.com/scientists-have-successfully-reversed-the-most-common-form-of-heart-failure-in-mice",
+      "title": "COMMON BLOOD PRESSURE PILL EXTENDS LIFESPAN, SLOWS AGING ACROSS MULTIPLE ANIMAL STUDIES",
+      "url": "https://www.sciencealert.com/common-blood-pressure-drug-boosts-lifespan-slows-aging-in-animals",
       "source": "ScienceAlert",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "category": "science"
+      "publishedAt": "2026-12-27T02:00:00Z",
+      "category": "longevity"
     },
     {
-      "title": "HAIR-LOSS GEL WAKES UP DORMANT STEM CELLS — ANTI-AGING BREAKTHROUGH IN DISGUISE?",
+      "title": "HAIR-LOSS GEL ENTERS TRIAL — WAKES UP STEM CELLS, COULD SLOW AGING ITSELF",
       "url": "https://www.medicalnewstoday.com/articles/age-appropriate-could-hair-loss-gel-help-slow-aging-waking-up-stem-cells",
       "source": "Medical News Today",
       "publishedAt": "2026-12-18T09:55:00Z",
       "category": "clinical"
     },
     {
-      "title": "BHUTAN'S SECRET LONGEVITY BIOTECH HAVEN COLLAPSES IN SPECTACULAR FASHION",
+      "title": "LONGEVITY STARTUPS FLEE REGULATORS — INJECTING STEM CELLS INTO OVARIES IN SECRET CLINICS",
+      "url": "https://www.businessinsider.com/where-longevity-startup-founders-skip-clinical-trials-austin-biotec-liberland-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-27T10:00:02Z",
+      "category": "clinical"
+    },
+    {
+      "title": "BHUTAN'S SECRET LONGEVITY UTOPIA COLLAPSES — INSIDE THE ANTI-AGING PROJECT THAT FELL APART",
       "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
       "source": "Wired",
       "publishedAt": "2026-12-07T12:00:00Z",
       "category": "longevity"
     },
     {
-      "title": "440 BILLIONAIRES WORTH $5.6 TRILLION ARE BETTING ON LIVING FOREVER",
+      "title": "OVARIES HOLD KEY TO LONGEVITY? NEW SCIENCE REWRITES WHAT WE KNOW ABOUT FEMALE AGING",
+      "url": "https://www.scientificamerican.com/article/why-ovaries-could-be-the-key-to-longevity/",
+      "source": "Scientific American",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "category": "science"
+    },
+    {
+      "title": "STANFORD: AGING GUT BACTERIA DESTROY MEMORY — AND SCIENTISTS FOUND HOW TO REVERSE IT",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "Science Daily",
+      "publishedAt": "2026-12-24T05:33:48Z",
+      "category": "science"
+    },
+    {
+      "title": "SCIENTISTS REVERSE MOST COMMON FORM OF HEART FAILURE IN MICE — HOPE FOR MILLIONS",
+      "url": "https://www.sciencealert.com/scientists-have-successfully-reversed-the-most-common-form-of-heart-failure-in-mice",
+      "source": "ScienceAlert",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "category": "science"
+    },
+    {
+      "title": "440 BILLIONAIRES WORTH $5.6 TRILLION BET BIG ON LIVING FOREVER — LONGEVITY BOOM ACCELERATES",
       "url": "https://fortune.com/2026/12/04/moonshot-billionaires-live-forever-longevity-ai-ubs/",
       "source": "Fortune",
       "publishedAt": "2026-12-04T18:01:02Z",
       "category": "longevity"
     },
     {
-      "title": "FDA HAMMERS STEM CELL CENTER OF GEORGIA WITH BLISTERING WARNING LETTER",
-      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-      "source": "FDA.gov",
-      "publishedAt": "2026-12-08T14:20:06Z",
+      "title": "STEM CELL THERAPY FOR KNEE ARTHRITIS EMERGES AS REAL CLINICAL OPTION — WHAT EVIDENCE SHOWS",
+      "url": "https://timesofindia.indiatimes.com/health/allogeneic-stem-cell-therapy-an-emerging-treatment-for-early-knee-arthritis/articleshow/137159101.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-30T05:24:24Z",
       "category": "clinical"
-    },
-    {
-      "title": "ABC INVESTIGATION: UNREGULATED WELLNESS PEPTIDES FOUND CONTAMINATED AND DANGEROUS",
-      "url": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-09T10:31:58Z",
-      "category": "clinical"
-    },
-    {
-      "title": "POLL: MOST PEOPLE DON'T ACTUALLY WANT TO LIVE MUCH LONGER — LONGEVITY FIELD STUNNED",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-18T10:00:00Z",
-      "category": "longevity"
     }
   ]
 }
